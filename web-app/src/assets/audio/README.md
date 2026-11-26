@@ -1,0 +1,1 @@
+Audio is served from public/assets/audio, not this directory. From the web-app terminal, run npm.cmd run audio:download, then refresh the browser and enable sound. See public/assets/audio/CREDITS.txt and web-app/README.md for the selected tracks and setup details.

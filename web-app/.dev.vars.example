@@ -1,0 +1,13 @@
+# Cloudflare/Vinext local server bindings. Copy to .dev.vars (gitignored).
+SUPABASE_URL=https://your-project.supabase.co
+SUPABASE_SECRET_KEY=sb_secret_replace_on_this_computer_only
+# Public key used by npm run leaderboard:build for the separate dashboard.
+SUPABASE_PUBLISHABLE_KEY=sb_publishable_replace_with_public_key
+
+# Local Gmail sender. Keep these OUT of Vercel and browser code.
+PUBLIC_LEADERBOARD_URL=
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=465
+SMTP_USER=
+SMTP_PASS=
+SMTP_FROM_NAME=Hit Dot Clown

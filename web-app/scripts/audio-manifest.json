@@ -1,0 +1,87 @@
+{
+  "music": [
+    {
+      "key": "idle",
+      "title": "One-eyed Maestro",
+      "isrc": "USUAN1100692",
+      "file": "idle.mp3",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100692"
+    },
+    {
+      "key": "background",
+      "title": "Super Circus",
+      "isrc": "USUAN1100057",
+      "file": "background.mp3",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100057"
+    },
+    {
+      "key": "frenzyMusic",
+      "title": "Circus Tent",
+      "isrc": "USUAN1100769",
+      "file": "frenzy.mp3",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100769"
+    }
+  ],
+  "effects": [
+    {
+      "key": "start",
+      "title": "Sport start bleeps",
+      "file": "start.wav",
+      "page": "https://mixkit.co/free-sound-effects/countdown/"
+    },
+    {
+      "key": "hit",
+      "title": "Arcade score interface",
+      "file": "hit.wav",
+      "page": "https://mixkit.co/free-sound-effects/arcade/"
+    },
+    {
+      "key": "warning",
+      "title": "Clock countdown bleeps",
+      "file": "warning.wav",
+      "page": "https://mixkit.co/free-sound-effects/countdown/"
+    },
+    {
+      "key": "wrong",
+      "title": "Game show wrong answer buzz",
+      "file": "wrong.wav",
+      "page": "https://mixkit.co/free-sound-effects/wrong/"
+    },
+    {
+      "key": "gameover",
+      "title": "Arcade retro game over",
+      "file": "gameover.wav",
+      "page": "https://mixkit.co/free-sound-effects/arcade/"
+    }
+  ],
+  "localEffects": [
+    {
+      "key": "pou",
+      "title": "Pou nya - user supplied, first response trimmed",
+      "file": "pou-nya.wav",
+      "page": "User supplied MP3",
+      "prepared": true
+    },
+    {
+      "key": "clownLaugh",
+      "title": "Clown Laugh 03 - alexisrivera3d (CC0)",
+      "file": "clown-laugh.wav",
+      "page": "https://freesound.org/people/alexisrivera3d/sounds/808419/",
+      "prepared": true
+    },
+    {
+      "key": "raceCountdown",
+      "title": "Race Start Countdown - kheetor (CC0 option)",
+      "file": "race-countdown.wav",
+      "page": "https://opengameart.org/content/race-start-countdown",
+      "prepared": true
+    },
+    {
+      "key": "roundComplete",
+      "title": "Original three-second synthesized success fanfare",
+      "file": "round-success.wav",
+      "page": "scripts/prepare-transition-audio.py",
+      "prepared": true
+    }
+  ]
+}
